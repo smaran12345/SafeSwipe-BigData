@@ -1,0 +1,6 @@
+kafka-python
+pyspark
+streamlit
+pandas
+plotly
+watchdog

@@ -1,0 +1,45 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+.env
+venv/
+env/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+*.egg-info/
+*.egg
+build/
+dist/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Docker
+*.pid
+docker-data/
+tmp/
+
+# Jupyter notebooks checkpoints (if used later)
+.ipynb_checkpoints/
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# OneDrive sync junk
+*.sync-conflict*
+
+# Environment config files
+.env.local
+.env.production
+.env.dev
